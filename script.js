@@ -118,6 +118,7 @@ class Calculator {
     this.operator = null;
     this.shouldResetInput = false;
     this.lastResult = null;
+    this.expressionEl.textContent = '';
     this.clearActiveOperator();
     this.updateDisplay();
   }
